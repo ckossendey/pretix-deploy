@@ -6,7 +6,7 @@ pretix-fontpack-free==1.11.2
 # Legal and info pages inside the shop (e.g. Teilnahmebedingungen), by pretix
 pretix-pages==1.6.4
 # Withdrawal function per EU directive 2023/2673 ("Widerrufsbutton"), by pretix
-pretix-withdrawal==1.1.0
+pretix-withdrawal==1.1.1
 # Tickets for Apple Wallet / Android wallets, by pretix
 pretix-passbook==1.14.1
 # Automatic bank transaction import via Enable Banking (PSD2), MIT, third party
