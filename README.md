@@ -240,7 +240,7 @@ letzten drei Versionen, also **spätestens alle drei Monate aktualisieren**.
 ## Lizenz
 
 - pretix steht unter der AGPLv3 mit Zusatzbedingungen
-  ([LICENSE von pretix](https://github.com/pretix/pretix/blob/v2026.9.0/LICENSE)).
+  ([LICENSE von pretix](https://github.com/pretix/pretix/blob/v2026.10.2/LICENSE)).
   Der Hinweis **„powered by pretix“** im Footer des Shops darf nicht entfernt
   werden.
 - Dieses Repo ist öffentlich und steht ebenfalls unter der AGPLv3
@@ -248,5 +248,5 @@ letzten drei Versionen, also **spätestens alle drei Monate aktualisieren**.
   offengelegt, wie es die Lizenz in manchen Fällen verlangt (z. B. Verkauf
   für Veranstaltungen Dritter).
 - Verwendete Quellen:
-  - pretix 2026.9.0: https://github.com/pretix/pretix/tree/v2026.9.0
+  - pretix 2026.10.2: https://github.com/pretix/pretix/tree/v2026.10.2
   - pretix-zugferd (Apache-2.0): https://github.com/pretix/pretix-zugferd
